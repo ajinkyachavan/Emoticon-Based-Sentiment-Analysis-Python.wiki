@@ -1,0 +1,1 @@
+Sentiment Analysis based on Emoji ranking and practical POS tagging approach
